@@ -1,4 +1,4 @@
-# CSC402 
+# CSC402
 
 # Semester App — Part 1
 
@@ -149,7 +149,63 @@ docs/Screenshots
 
 
 
-## AI Use \& Disclosure Log
+##### Lab 7 — Semester App Part 4
+
+
+
+Features Added
+
+\- Added a `StudyTask` data class with task ID, title, course, and completion state
+
+\- Updated `PlannerUiState` to use a list of `StudyTask`
+
+\- Computed task progress directly from the task list
+
+\- Added a reusable and stateless `TaskItem` composable
+
+\- Added a `Checkbox` to mark tasks as done
+
+\- Displayed tasks using `LazyColumn`
+
+\- Added stable item keys using task IDs
+
+\- Updated task completion using `map` and `copy`
+
+\- Added navigation from a task row to the Task Detail screen
+
+\- Preserved task completion state while navigating back
+
+\- Added three Compose previews
+
+
+
+##### Lab 7 Submission Evidence
+
+The required screenshots are available in:
+
+
+
+`docs/Screenshots`
+
+
+
+\- `P4\\\_1\\\_TaskRowSketch.png`
+
+\- `P4\\\_TaskItem\\\_NotDone\\\_Preview.png`
+
+\- `P4\\\_TaskItem\\\_Done\\\_Preview.png`
+
+\- `P4\\\_HomeScreen\\\_Preview.png`
+
+\- `P4\\\_RunningList\\\_2Done.png`
+
+\- `P4\\\_TaskDetailScreen.png`
+
+
+
+
+
+###### AI Use \& Disclosure Log
 
 
 
@@ -222,4 +278,92 @@ I used ChatGPT to help me understand the Lab 6 guide and complete the TODOs step
 ###### Changes and work completed by me:
 
 I copied the provided starter files into my existing StudyPlanner project, updated the package names, completed the TODOs in Android Studio, connected StudyPlannerRoute to my existing navigation setup, and tested the application. I tested adding tasks, empty input, rotation while typing, rotation after adding tasks, and closing the application from Recents. I confirmed that the draft and task list survive rotation and that the task list resets after the app is fully closed. I then committed and pushed the completed Lab 6 work to GitHub.
+
+
+
+
+
+###### AI Use \& Disclosure Log
+
+&#x20;Date: 02/11/2026
+
+
+
+###### AI Tool: ChatGPT
+
+
+
+###### How AI was used:  
+
+AI was used to help understand the Lab 7 Semester App Part 4 requirements, create the `StudyTask` structure, implement the reusable `TaskItem`, use `LazyColumn`, connect task completion events, preserve task state during navigation, and prepare the required previews.
+
+
+
+###### Work completed by the student:  
+
+I created and edited the project files in Android Studio, tested task completion and navigation in the emulator, verified that task state remained after returning from the detail screen, created the required sketch, generated the previews, captured the required screenshots, and organized the submission files in GitHub.
+
+
+
+#### Lecture 8 \& Lecture 10 — Today Screen and Room Database
+
+
+
+##### Lecture 8
+
+\- Added the Today screen
+
+\- Added `TodayUiState`
+
+\- Added `TodayViewModel`
+
+\- Added task loading using StateFlow
+
+\- Added task completion messages using Snackbar
+
+\- Added a Help message
+
+\- Used `collectAsStateWithLifecycle`
+
+\- Used `LaunchedEffect` and `rememberCoroutineScope`
+
+
+
+##### Lecture 10
+
+\- Added Room database persistence
+
+\- Converted `StudyTask` into a Room Entity
+
+\- Added `StudyTaskDao`
+
+\- Added `StudyDatabase`
+
+\- Added `TaskRepository`
+
+\- Replaced the fake repository with Room
+
+\- Added the ability to create new tasks
+
+\- Saved task completion state in the database
+
+\- Tasks remain after the app is fully closed and reopened
+
+\- Verified saved data using Database Inspector
+
+
+
+##### Testing
+
+\- Added a new task successfully
+
+\- Verified the “Task added” message
+
+\- Marked a task as done
+
+\- Verified the “Marked as done” message
+
+\- Closed and reopened the app and confirmed tasks were still saved
+
+\- Verified rows in the `study\_tasks` table using Database Inspector
 
