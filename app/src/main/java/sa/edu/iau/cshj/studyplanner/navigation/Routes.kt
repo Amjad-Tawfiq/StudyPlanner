@@ -9,3 +9,5 @@ object PlannerHome
 data class TaskDetail(
     val id: Int
 )
+ @Serializable
+object Today

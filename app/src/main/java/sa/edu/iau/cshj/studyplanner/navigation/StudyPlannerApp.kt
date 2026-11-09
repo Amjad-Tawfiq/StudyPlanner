@@ -7,6 +7,7 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
 import sa.edu.iau.cshj.studyplanner.PlannerHomeRoute
 import sa.edu.iau.cshj.studyplanner.TaskDetailRoute
+import sa.edu.iau.cshj.studyplanner.TodayRoute
 
 @Composable
 fun StudyPlannerApp() {
@@ -14,7 +15,7 @@ fun StudyPlannerApp() {
 
     NavHost(
         navController = navController,
-        startDestination = PlannerHome
+        startDestination = Today
     ) {
         composable<PlannerHome> {
             PlannerHomeRoute(
@@ -43,5 +44,8 @@ fun StudyPlannerApp() {
                 }
             )
         }
+        composable<Today> {
+            TodayRoute()
+        }
     }
-}
+    }
